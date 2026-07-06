@@ -28,7 +28,7 @@
             
             // Close menu when clicking outside
             document.addEventListener('click', function(event) {
-                const isClickInsideMenu = navMenu.contains(event.target);
+                const isClickInsideMenu = navMenu.contains(event.target); 
                 const isClickOnButton = mobileMenuBtn.contains(event.target);
                 
                 if (!isClickInsideMenu && !isClickOnButton && navUl.classList.contains('show')) {
@@ -172,9 +172,9 @@
             <h2 class="section-title">About Me</h2>
             <div class="about-me-grid">
                 <div class="about-me-text">
-                    <p>I've worked with organizations across various industries, ranging from IT and cybersecurity to aviation and healthcare, to solve performance challenges and drive measurable business outcomes. 
-                        By leveraging learning analytics and employee performance data, I uncover actionable insights that help leaders make data-driven decisions and improve organizational performance.<br>
-                    <br>Passionate about solving business problems at the intersection of people, data, and business impact.</p>
+                    <p>I've worked with organizations across various industries, ranging from IT and cybersecurity to aviation and healthcare, to solve performance challenges and drive measurable business outcomes.</p>
+                    <p>By leveraging performance gap analysis, learning analytics, and employee performance data, I uncover actionable insights that help leaders make data-driven decisions, and improve organizational performance.</p>
+                    <p>Passionate about solving business problems at the intersection of people, data, and business impact.</p>
                 </div>
                 <div class="about-me-interests">
                     <h3 class="interests-title">Hobbies &amp; Interests</h3>
@@ -260,6 +260,18 @@
                         <h3 class="project-title">Cognito Blox</h3>
                         <p class="project-category">Learning Components Library (Next.js, Tailwind CSS) | Articulate Community</p>
                         <p>Developed a tool that automates the generation of engaging, customizable learning components, enhancing both learner experience and designer productivity.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://phishing-training.netlify.app/" target="_blank" class="project-item" data-category="learning-solutions">
+                <div class="project-card">
+                    <div class="project-image" style="background-image: url('images/phistraining.png');">
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Phishing Training</h3>
+                        <p class="project-category">Phishing Training (HTML, CSS, JS) | CBAA Contractor </p>
+                        <p>Phishing awareness course that teaches phishing detection through email simulations and competency-based reporting and certification.</p>
                     </div>
                 </div>
             </a>
@@ -414,7 +426,7 @@
 
             
             
-             <a href="https://www.youtube.com/watch?v=MxhaTj35Uxg&ab_channel=xay" target="_blank" class="project-item" data-category="design">
+             <!-- <a href="https://www.youtube.com/watch?v=MxhaTj35Uxg&ab_channel=xay" target="_blank" class="project-item" data-category="design">
                 <div class="project-card">
                     <div class="project-image" style="background-image: url('images/iphone.png');">
                     </div>
@@ -424,7 +436,7 @@
                         <p>Crafted dynamic 2D animation transitions in After Effects to demonstrate the transformation of simple shapes into complex objects through motion graphics.</p>
                     </div>
                 </div>
-            </a>
+            </a> -->
             
             <!-- <a href="https://www.behance.net/gallery/194238579/Maple-Tails-Landing-Page-UI-Design" target="_blank">
                 <div class="project-card">
